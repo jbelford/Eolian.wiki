@@ -30,7 +30,7 @@ Examples:
 `add my tracks`
 * Adds your public tracks from your SoundCloud profile
 
-`add my favorites`
+`add my likes`
 * Add your liked songs from your SoundCloud profile
 
 `add my playlist (cool playlist) spotify`
