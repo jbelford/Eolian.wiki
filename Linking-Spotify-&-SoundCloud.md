@@ -5,6 +5,8 @@ This allows you to more easily search for things related to your account such as
 For SoundCloud, this could be your public playlists, likes, or tracks.
 For Spotify, this would just be your public playlists, as likes are not public information.
 
+You can use the `unlink` command with SoundCloud and/or Spotify keywords to remove the linked account from your profile.
+
 # Link & Unlink Commands
 
 Use `help link` to see information about how to use this command.
