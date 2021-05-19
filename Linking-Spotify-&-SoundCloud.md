@@ -5,8 +5,6 @@ This allows you to more easily search for things related to your account such as
 For SoundCloud, this could be your public playlists, likes, or tracks.
 For Spotify, this would just be your public playlists, as likes are not public information.
 
-You can use the `unlink` command with SoundCloud and/or Spotify keywords to remove the linked account from your profile.
-
 # Link & Unlink Commands
 
 Use `help link` to see information about how to use this command.
@@ -18,6 +16,8 @@ For SoundCloud, you may provide the QUERY pattern to search for your account nam
 Searching for Spotify user profiles is not yet supported by this bot. To add your Spotify account, you must instead provide a URL to your Spotify profile OR a Spotify URI.
 
 This information can be found by either going to your profile on the web browser and copying the URL or in the desktop client on your profile you can hit the "..." and you can find a link that way.
+
+You can use the `unlink` command with SoundCloud and/or Spotify keywords to remove the linked account from your profile.
 
 # The MY Keyword
 
