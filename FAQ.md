@@ -16,6 +16,10 @@ ShuffleBot had basic support for playlists, but the feature was mostly used as a
 
 Eolian takes a different direction. Managing playlists through a bot, even with a UI is usually a poor experience and likely to be a wasted effort in terms of development.
 
+# Is there shorthand for commands and keywords?
+
+Not yet. However this will be considered for the future.
+
 It is much easier for users to create and manage playlists on sites such as YouTube, SoundCloud or Spotify. Identifiers were added to the bot to allow users to reference these playlists they create elsewhere very quickly and easily.
 
 Recommendation: use YouTube, SoundCloud, or Spotify to create and manage your playlists. Then save an identifier to that playlist so you can queue it up on the bot easily :)
