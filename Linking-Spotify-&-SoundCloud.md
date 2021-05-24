@@ -13,7 +13,7 @@ The `link` command is what you will use to associate your account.
 
 For SoundCloud, you may provide the QUERY pattern to search for your account name. Example, `link (Jack Belford) soundcloud` would be an easy way to link my SoundCloud account.
 
-Searching for Spotify user profiles is not yet supported by this bot. To add your Spotify account, you must instead provide a URL to your Spotify profile OR a Spotify URI.
+Searching for Spotify user profiles is not supported by the Spotify API. To add your Spotify account, you must instead provide a URL to your Spotify profile OR a Spotify URI.
 
 This information can be found by either going to your profile on the web browser and copying the URL or in the desktop client on your profile you can hit the "..." and you can find a link that way.
 
