@@ -45,13 +45,13 @@ Patterns are special syntax used for certain types of information which can be p
 
 The most common patterns which you will use are QUERY, IDENTIFIER, and URL.
 
-### QUERY Pattern
+### SEARCH Pattern
 
-The QUERY pattern is used for SEARCHING. If a command accepts the QUERY pattern it means that you can search for something.
+The SEARCH pattern is used for SEARCHING. If a command accepts the SEARCH pattern it means that you can search for something.
 
-From the previous example, the command `add (what is love)` is an example of using the query pattern to supply the search terms for a song "what is love". This will result in the bot searching YouTube and providing you a list of results to choose from. It will then add your chosen result to the queue.
+From the previous example, the command `add (what is love)` is an example of using the SEARCH pattern to supply the search terms for a song "what is love". This will result in the bot searching YouTube and providing you a list of results to choose from. It will then add your chosen result to the queue.
 
-Anytime a command allows you to search for something it will support the QUERY pattern and will always use this same syntax `(<search terms>)`
+Anytime a command allows you to search for something it will support the SEARCH pattern and will always use this same syntax `(<search terms>)`
 
 ### IDENTIFIER Pattern
 
