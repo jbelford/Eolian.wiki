@@ -55,7 +55,7 @@ Anytime a command allows you to search for something it will support the SEARCH 
 
 ### IDENTIFIER Pattern
 
-The identifier pattern is very similar to the QUERY pattern except it uses square brackets to indicate to the bot that you are referring to a personal identifier.
+The identifier pattern is very similar to the SEARCH pattern except it uses square brackets to indicate to the bot that you are referring to a personal identifier.
 
 For example, `add [secret_album]` indicates to add songs from the identifier `secret_album`.
 
