@@ -43,7 +43,7 @@ Calling `add (what is love) next` will add the song result to the front of the q
 
 Patterns are special syntax used for certain types of information which can be provided to a command.
 
-The most common patterns which you will use are QUERY, IDENTIFIER, and URL.
+The most common patterns which you will use are SEARCH, IDENTIFIER, and URL.
 
 ### SEARCH Pattern
 
