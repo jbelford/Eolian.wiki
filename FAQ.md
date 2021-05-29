@@ -1,3 +1,9 @@
+# Can I play private Spotify playlists?
+
+Yes! But you won't be able to search for them. To use a private Spotify playlist, you need to copy a link to the playlist and provide that to the `add` command.
+
+For easier access in the future, you can create an identifier to your private playlist so you don't have to copy the link each time.
+
 # Can I change the command prefix?
 
 As of right now this is not an option. You may @ the bot directly if this conflicts with other bots.
