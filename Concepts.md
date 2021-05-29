@@ -8,6 +8,8 @@ Using the `help` command with no arguments will show the list of categories.
 
 Commands are grouped by category. Provide the number or name of the category to see which commands are available.
 
+### Note: You can use the `help` command in DMs with the bot. To know what other commands you can use in DMs see the footer in the command details for the commands
+
 If you use `help help` you will be provided details of how to use the `help` command.
 
 # Commands, Keywords and Patterns
