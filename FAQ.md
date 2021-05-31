@@ -6,13 +6,13 @@ For easier access in the future, you can create an identifier to your private pl
 
 # Can I change the command prefix?
 
-As of right now this is not an option. You may @ the bot directly if this conflicts with other bots.
-In the future support for slash commands may be added as well.
+Yes. Admins of a server are allowed to change the bot prefix. You can use the `config` command to do this.
+
+*Note: If you forget the prefix that you set for the bot you can execute commands by @ mentioning the bot instead to reconfigure
 
 # What can I configure for my server?
 
-Nothing.
-There are not yet any plans to support configurations at a server level. 
+See the `config` command if you are an admin to see what you can configure.
 
 # Will playlist management be supported?
 
