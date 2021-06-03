@@ -11,6 +11,7 @@ You can set a server default if you would like to not have to update the volume 
 
 Ex:
 Set the default to 50%
+
 `config volume 50`
 
 # Command Prefix
@@ -46,6 +47,7 @@ play what is love -next
 You can configure the bot to use either syntax using `config`:
 
 `config syntax traditional`
+
 `config syntax keyword`
 
 
