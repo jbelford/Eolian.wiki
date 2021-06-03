@@ -12,7 +12,7 @@ Yes. Admins of a server are allowed to change the bot prefix. You can use the `c
 
 # What can I configure for my server?
 
-See the `config` command if you are an admin to see what you can configure.
+See this page https://github.com/jbelford/Eolian/wiki/Server-Configurations
 
 # Will playlist management be supported?
 
