@@ -44,6 +44,10 @@ add -my -spotify -playlist awesome playlist
 play what is love -next
 ```
 
+In traditional syntax, the SEARCH pattern means you must provide free-form text and no parenthesis are required. However, all other keywords now must be provided with a dash `-` prefix and even some patterns such as TOP and BOTTOM also have this requirement.
+
+The `help` details show examples of usage using the preferred server syntax however in DMs the bot will currently always only show examples using keyword-based syntax. 
+
 You can configure the bot to use either syntax using `config`:
 
 `config syntax traditional`
