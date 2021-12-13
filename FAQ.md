@@ -8,6 +8,11 @@ For easier access in the future, you can create an identifier to your private pl
 
 Yes. Admins of a server are allowed to change the bot prefix. You can use the `config` command to do this.
 
+# Can I assign a DJ?
+
+Yes. 
+See this page https://github.com/jbelford/Eolian/wiki/Server-Configurations
+
 *Note: If you forget the prefix that you set for the bot you can execute commands by @ mentioning the bot instead to reconfigure
 
 # What can I configure for my server?
