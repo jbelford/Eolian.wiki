@@ -54,6 +54,41 @@ You can configure the bot to use either syntax using `config`:
 
 `config syntax keyword`
 
+## DJ Role
+
+You can configure the bot so that only users with a certain role my use commands related to manipulating the player and queue. By default, everyone in the server is a DJ.
+
+You can set the role like so:
+
+`config dj @role`
+
+If you would like to unset the role you can do so:
+
+`config dj clear`
+
+If you want to know if a command is only available to a DJ role, use `help <command>`. The footer of the help details will indicate `Yes`, `Limited`, or `No`.
+
+`Yes` means only DJs can use this command / keyword. (If no DJ role is set then everyone can use this command)
+
+`Limited` means that users can use this command / keyword if you have enabled limited DJ.
+
+`No` means that non-DJs can use this command.
+
+_Note: Admins are always DJs_
+
+## Limited DJ
+
+You may want to allow non-DJs to still have _some_ abilities such as adding songs to the queue as well as look at the queue.
+
+Use the following command to enable/disable limited DJ:
+
+`config dj_limited true`
+
+`config dj_limited false`
+
+Note that the `dj_limited` config will not have any effect if DJ role is not set.
+
+Note that limited DJ's are not allowed to use the `next` keyword and so are only allowed to add songs to the end of the queue.
 
 
 
