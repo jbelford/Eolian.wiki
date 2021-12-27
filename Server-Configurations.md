@@ -58,13 +58,13 @@ You can configure the bot to use either syntax using `config`:
 
 You can configure the bot so that only users with a certain role may use commands related to manipulating the player and queue. By default, everyone in the server is a DJ.
 
-You can set the role like so:
+You can assign a role DJ permission like so:
 
-`config dj @role`
+`config dj_add @role`
 
 If you would like to unset the role you can do so:
 
-`config dj clear`
+`config dj_remove @role`
 
 If you want to know if a command is only available to a DJ role, use `help <command>`. The footer of the help details will indicate `Yes`, `Limited`, or `No`.
 
