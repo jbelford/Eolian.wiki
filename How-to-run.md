@@ -1,5 +1,5 @@
 # Requirements
-* Node 16 LTS *or* Docker
+* Node 16 LTS & Yarn *or* Docker
 * Mongo
 * YouTube API key
 * Spotify API key
@@ -12,12 +12,12 @@
 # Steps
 
 1. Clone this project
-2. `npm install`
+2. `yarn install`
 3. Set environment variables.
     * See `src\common\env.ts` for the full list of environment variables
     * This project uses DotEnv so you can add them to a `.env` file in the project root
-4. `npm run build`
-5. `npm start` 
+4. `yarn run build`
+5. `yarn start` 
 
 # Troubleshooting
 
