@@ -2,9 +2,11 @@
 * Node 16 LTS *or* Docker
 * Mongo
 * YouTube API key
-* Bing API key
 * Spotify API key
 * Discord token
+
+# Optional
+* Bing API key (improves Spotify stream results)
 * SoundCloud Api key (Recommended but optional)
 
 # Steps
