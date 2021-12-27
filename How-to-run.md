@@ -7,7 +7,7 @@
 
 # Optional
 * Bing API key (improves Spotify stream results)
-* SoundCloud Api key (Recommended but optional)
+* SoundCloud Api key (sort of optional. Bot will respond with error if user attempts to stream soundcloud)
 
 # Steps
 
