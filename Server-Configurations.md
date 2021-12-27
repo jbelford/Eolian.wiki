@@ -54,7 +54,7 @@ You can configure the bot to use either syntax using `config`:
 
 `config syntax keyword`
 
-# DJ Role
+# DJ Roles
 
 You can configure the bot so that only users with a certain role may use commands related to manipulating the player and queue. By default, everyone in the server is a DJ.
 
