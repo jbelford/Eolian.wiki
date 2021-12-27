@@ -1,5 +1,5 @@
 # Requirements
-* Node 16 LTS OR Docker
+* Node 16 LTS *or* Docker
 * Mongo
 * YouTube API key
 * Bing API key
