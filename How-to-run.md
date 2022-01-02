@@ -1,9 +1,13 @@
 # Requirements
-* Node 16 LTS & Yarn (Debian-like Linux Env) *or* Docker
+* Linux Environment
+* Node 16 LTS
+* Yarn
 * Mongo
 * YouTube API key
 * Spotify API key
 * Discord token
+
+> Note: Bot may not work in non-linux environments. Using Docker may be easier to run for self-hosting
 
 # Optional
 * Bing API key (improves Spotify stream results)
@@ -26,7 +30,7 @@ You will need a client id and secret. However, SoundCloud does not accept new AP
 
 # Docker Alternative
 
-Docker may be a faster way to get up and running and will avoid installation issues.
+Docker may be a faster way to get up and running and will avoid installation issues. 
 
 Simply build the image and run the container. You will still need to pass the required environment variables when running the container.
 
