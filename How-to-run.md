@@ -1,5 +1,5 @@
 # Requirements
-* Node 16 LTS & Yarn *or* Docker
+* Node 16 LTS & Yarn (Debian-like Linux Env) *or* Docker
 * Mongo
 * YouTube API key
 * Spotify API key
