@@ -26,7 +26,9 @@ Eolian requires you to provide permission from Spotify. Whenever you make a quer
 
 Eolian will DM you a link which you need to click. This will open the Spotify authentication portal and show you the information being provided. Eolian only requests to READ your user information and does not have permission to modify anything related to your account, playlists, likes, etc.
 
-Once you accept you will be redirected to a page showing confirmation. You can then exit this page and return back to Discord.
+Once you accept you will be redirected to a page showing confirmation. You can then exit this page and return to Discord.
+
+You can initiate this flow by either searching for your playlist using a query such as `!add my spotify playlist (some playlist)` or you can call `!link spotify`
 
 
 You can use the `unlink` command with SoundCloud and/or Spotify keywords to remove the linked account from your profile.
