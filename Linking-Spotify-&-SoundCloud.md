@@ -45,7 +45,9 @@ Examples:
 * Adds your public tracks from your SoundCloud profile
 
 `add my spotify likes` (When OAUTH is configured)
+
 `add my soundcloud likes`
+
 `add my likes` (Default to Spotify if OAUTH is configured - otherwise will default to SoundCloud)
 
 `add my playlist (cool playlist) spotify`
