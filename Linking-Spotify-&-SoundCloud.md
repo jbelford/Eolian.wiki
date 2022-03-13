@@ -44,8 +44,9 @@ Examples:
 `add my tracks`
 * Adds your public tracks from your SoundCloud profile
 
-`add my likes`
-* Add your liked songs from your SoundCloud profile
+`add my spotify likes` (When OAUTH is configured)
+`add my soundcloud likes`
+`add my likes` (Default to Spotify if OAUTH is configured - otherwise will default to SoundCloud)
 
 `add my playlist (cool playlist) spotify`
 * Searches your Spotify profile for "cool playlist", will ask you to select the result and then it will add that playlist's tracks to the queue
