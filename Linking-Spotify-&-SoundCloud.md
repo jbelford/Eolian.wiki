@@ -13,9 +13,21 @@ The `link` command is what you will use to associate your account.
 
 For SoundCloud, you may provide the SEARCH pattern to search for your account name. Example, `link (Jack Belford) soundcloud` would be an easy way to link my SoundCloud account.
 
-Searching for Spotify user profiles is not supported by the Spotify API. To add your Spotify account, you must instead provide a URL to your Spotify profile OR a Spotify URI.
+## Linking Spotify (Old Flow)
+> Note: This flow is only if OAUTH is disabled for Spotify.
+
+The Spotify API does not support searching for Spotify user profiles. To add your Spotify account, you must instead provide a URL to your Spotify profile OR a Spotify URI.
 
 This information can be found by either going to your profile on the web browser and copying the URL or in the desktop client on your profile you can hit the "..." and you can find a link that way.
+
+## Linking Spotify (New Flow)
+
+Eolian requires you to provide permission from Spotify. Whenever you make a query using the `MY` keyword indicating to fetch a `Spotify` resource such as a playlist, the bot will ask you to authenticate (if you have not yet provided permission or if you revoked access).
+
+Eolian will DM you a link which you need to click. This will open the Spotify authentication portal and show you the information being provided. Eolian only requests to READ your user information and does not have permission to modify anything related to your account, playlists, likes, etc.
+
+Once you accept you will be redirected to a page showing confirmation. You can then exit this page and return back to Discord.
+
 
 You can use the `unlink` command with SoundCloud and/or Spotify keywords to remove the linked account from your profile.
 
