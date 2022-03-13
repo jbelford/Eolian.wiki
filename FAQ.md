@@ -2,13 +2,14 @@
 
 Yes! But you won't be able to search for them. To use a private Spotify playlist, you need to copy a link to the playlist and provide that to the `add` command.
 
+For easier access in the future, you can create an identifier to your private playlist so you don't have to copy the link each time.
+
 ## Update!
 
 New versions of Eolian support Spotify Authentication Code flow. This means that the bot will now provide you an authentication link asking for you to sign into your account to provide authentication. The bot can store a token which it can use to read information about your account and will be able to fetch private playlists when searching.
 
 See more details https://github.com/jbelford/Eolian/wiki/Linking-Spotify-&-SoundCloud
 
-For easier access in the future, you can create an identifier to your private playlist so you don't have to copy the link each time.
 
 # Can I change the command prefix?
 
