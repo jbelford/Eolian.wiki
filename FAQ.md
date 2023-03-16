@@ -40,4 +40,4 @@ Recommendation: use YouTube, SoundCloud, or Spotify to create and manage your pl
 
 # Is there shorthand for commands and keywords?
 
-Not yet. However this will be considered for the future.
+Yes. Use `help <command>` to see shorthand you can use
