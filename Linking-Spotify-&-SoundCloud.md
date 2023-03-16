@@ -31,7 +31,7 @@ Once you accept you will be redirected to a page showing confirmation. You can t
 You can initiate this flow by either searching for your playlist using a query such as `!add my spotify playlist (some playlist)` or you can call `!link spotify`
 
 
-You can use the `unlink` command with SoundCloud and/or Spotify keywords to remove the linked account from your profile.
+You can use the `unlink` command with SoundCloud and/or Spotify keywords to remove the linked account from your profile. To revoke Eolian's access completely you should sign into your Spotify account and navigate to authorized apps page.
 
 # The MY Keyword
 
