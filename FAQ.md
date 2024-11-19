@@ -1,3 +1,7 @@
+# YouTube limitation for Eolian bot (2024 Update)
+
+Streaming YouTube to voice has become more expensive and is only allowed on select guilds. As such, only SoundCloud streaming will be permitted for the public. If you want YouTube / Spotify it is recommended to follow the guides to self-host.
+
 # Can I play private Spotify playlists?
 
 Yes! But you won't be able to search for them. To use a private Spotify playlist, you need to copy a link to the playlist and provide that to the `add` command.
